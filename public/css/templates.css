@@ -1,0 +1,505 @@
+/* ==========================================================================
+   5 Clean, Professional, ATS-Friendly Resume Templates
+   Designed for Freshers & College Students
+   Pure White Background with Navy Blue Accents
+   ========================================================================== */
+
+/* Universal Template Base inside the .resume-paper */
+.resume-paper {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: #1e293b;
+  line-height: 1.45;
+  padding: 38px 44px;
+  background: #ffffff;
+}
+
+.resume-paper h1,
+.resume-paper h2,
+.resume-paper h3,
+.resume-paper h4 {
+  color: #0f2b5c; /* Primary Navy */
+  margin: 0;
+}
+
+.resume-paper p,
+.resume-paper li {
+  font-size: 10pt;
+  color: #334155;
+}
+
+.resume-paper ul {
+  padding-left: 1.15rem;
+  margin-top: 0.25rem;
+}
+
+.resume-paper li {
+  margin-bottom: 0.2rem;
+}
+
+/* ==========================================================================
+   TEMPLATE 1: Classic ATS (Single-column, high parseability, centered)
+   ========================================================================== */
+.template-classic-ats {
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+.template-classic-ats .r-header {
+  text-align: center;
+  border-bottom: 2px solid #0f2b5c;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+.template-classic-ats .r-name {
+  font-size: 22pt;
+  font-weight: 700;
+  color: #0f2b5c;
+  letter-spacing: 0.02em;
+}
+
+.template-classic-ats .r-headline {
+  font-size: 11pt;
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-top: 2px;
+}
+
+.template-classic-ats .r-contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 9pt;
+  margin-top: 6px;
+  color: #475569;
+}
+
+.template-classic-ats .r-contact span {
+  display: inline-flex;
+  align-items: center;
+}
+
+.template-classic-ats .r-contact span:not(:last-child)::after {
+  content: "•";
+  margin-left: 10px;
+  color: #94a3b8;
+}
+
+.template-classic-ats .r-section {
+  margin-bottom: 14px;
+}
+
+.template-classic-ats .r-section-title {
+  font-size: 11.5pt;
+  font-weight: 700;
+  color: #0f2b5c;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #0f2b5c;
+  padding-bottom: 2px;
+  margin-bottom: 6px;
+}
+
+.template-classic-ats .r-entry {
+  margin-bottom: 8px;
+}
+
+.template-classic-ats .r-entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.template-classic-ats .r-entry-title {
+  font-weight: 700;
+  font-size: 10.5pt;
+  color: #0f172a;
+}
+
+.template-classic-ats .r-entry-sub {
+  font-style: italic;
+  font-size: 9.5pt;
+  color: #334155;
+}
+
+.template-classic-ats .r-entry-date {
+  font-size: 9pt;
+  font-weight: 600;
+  color: #475569;
+}
+
+.template-classic-ats .r-skills-group {
+  margin-bottom: 4px;
+  font-size: 9.5pt;
+}
+
+.template-classic-ats .r-skills-label {
+  font-weight: 700;
+  color: #0f2b5c;
+}
+
+/* ==========================================================================
+   TEMPLATE 2: Modern Minimalist (Navy Accent Bar, Sans-Serif)
+   ========================================================================== */
+.template-modern-navy {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.template-modern-navy .r-header {
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+.template-modern-navy .r-name {
+  font-size: 23pt;
+  font-weight: 800;
+  color: #0f2b5c;
+  letter-spacing: -0.02em;
+}
+
+.template-modern-navy .r-headline {
+  font-size: 11pt;
+  font-weight: 600;
+  color: #2563eb;
+  margin-top: 2px;
+}
+
+.template-modern-navy .r-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 9pt;
+  margin-top: 8px;
+  color: #475569;
+}
+
+.template-modern-navy .r-section {
+  margin-bottom: 15px;
+}
+
+.template-modern-navy .r-section-title {
+  font-size: 11pt;
+  font-weight: 700;
+  color: #0f2b5c;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-left: 4px solid #0f2b5c;
+  padding-left: 8px;
+  margin-bottom: 8px;
+}
+
+.template-modern-navy .r-entry {
+  margin-bottom: 8px;
+}
+
+.template-modern-navy .r-entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.template-modern-navy .r-entry-title {
+  font-weight: 700;
+  font-size: 10pt;
+  color: #0f172a;
+}
+
+.template-modern-navy .r-entry-sub {
+  font-weight: 500;
+  font-size: 9.5pt;
+  color: #1e3a8a;
+}
+
+.template-modern-navy .r-entry-date {
+  font-size: 8.5pt;
+  font-weight: 600;
+  color: #64748b;
+}
+
+/* ==========================================================================
+   TEMPLATE 3: Compact Tech (Dense, Skills First, Code/Project Focus)
+   ========================================================================== */
+.template-compact-tech {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, monospace, sans-serif;
+  padding: 30px 38px;
+}
+
+.template-compact-tech .r-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 2px solid #1e3a8a;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.template-compact-tech .r-name {
+  font-size: 21pt;
+  font-weight: 800;
+  color: #0f2b5c;
+  line-height: 1.1;
+}
+
+.template-compact-tech .r-headline {
+  font-size: 10pt;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.template-compact-tech .r-contact {
+  text-align: right;
+  font-size: 8.5pt;
+  color: #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.template-compact-tech .r-section {
+  margin-bottom: 12px;
+}
+
+.template-compact-tech .r-section-title {
+  font-size: 10pt;
+  font-weight: 800;
+  color: #1e3a8a;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: #eff6ff;
+  padding: 3px 6px;
+  border-radius: 2px;
+  margin-bottom: 6px;
+  border-left: 3px solid #1e3a8a;
+}
+
+.template-compact-tech .r-entry {
+  margin-bottom: 6px;
+}
+
+.template-compact-tech .r-entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.template-compact-tech .r-entry-title {
+  font-weight: 700;
+  font-size: 9.5pt;
+  color: #0f172a;
+}
+
+.template-compact-tech .r-entry-sub {
+  font-size: 9pt;
+  color: #0f2b5c;
+  font-weight: 600;
+}
+
+.template-compact-tech .r-entry-date {
+  font-size: 8.5pt;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.template-compact-tech .r-tech-badge {
+  display: inline-block;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 8pt;
+  font-family: monospace;
+  margin-left: 6px;
+}
+
+/* ==========================================================================
+   TEMPLATE 4: Two-Column Corporate (Clean Grid, Sidebar)
+   ========================================================================== */
+.template-two-column {
+  padding: 0;
+  display: flex;
+  min-height: 1123px;
+}
+
+.template-two-column .r-sidebar {
+  width: 32%;
+  background-color: #f8fafc;
+  border-right: 1px solid #e2e8f0;
+  padding: 34px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.template-two-column .r-main {
+  width: 68%;
+  padding: 34px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.template-two-column .r-name {
+  font-size: 19pt;
+  font-weight: 800;
+  color: #0f2b5c;
+  line-height: 1.15;
+}
+
+.template-two-column .r-headline {
+  font-size: 9.5pt;
+  font-weight: 600;
+  color: #2563eb;
+  margin-top: 4px;
+}
+
+.template-two-column .r-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 8.5pt;
+  color: #475569;
+}
+
+.template-two-column .r-section-title {
+  font-size: 10pt;
+  font-weight: 700;
+  color: #0f2b5c;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1.5px solid #0f2b5c;
+  padding-bottom: 2px;
+  margin-bottom: 8px;
+}
+
+.template-two-column .r-entry {
+  margin-bottom: 8px;
+}
+
+.template-two-column .r-entry-title {
+  font-weight: 700;
+  font-size: 9.5pt;
+  color: #0f172a;
+}
+
+.template-two-column .r-entry-sub {
+  font-size: 9pt;
+  color: #1e3a8a;
+  font-weight: 500;
+}
+
+.template-two-column .r-entry-date {
+  font-size: 8pt;
+  color: #64748b;
+}
+
+/* ==========================================================================
+   TEMPLATE 5: Executive Elegant (Top Navy Border, Subtle Dividers)
+   ========================================================================== */
+.template-executive {
+  border-top: 6px solid #0f2b5c;
+}
+
+.template-executive .r-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+.template-executive .r-name {
+  font-size: 22pt;
+  font-weight: 800;
+  color: #0f2b5c;
+  letter-spacing: -0.01em;
+}
+
+.template-executive .r-headline {
+  font-size: 10.5pt;
+  font-weight: 600;
+  color: #475569;
+  margin-top: 2px;
+}
+
+.template-executive .r-contact {
+  text-align: right;
+  font-size: 8.5pt;
+  color: #334155;
+  line-height: 1.45;
+}
+
+.template-executive .r-section {
+  margin-bottom: 14px;
+}
+
+.template-executive .r-section-title {
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: #0f2b5c;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.template-executive .r-section-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #e2e8f0;
+}
+
+.template-executive .r-entry {
+  margin-bottom: 8px;
+}
+
+.template-executive .r-entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.template-executive .r-entry-title {
+  font-weight: 700;
+  font-size: 10pt;
+  color: #0f172a;
+}
+
+.template-executive .r-entry-sub {
+  font-size: 9.5pt;
+  color: #1e3a8a;
+  font-weight: 500;
+}
+
+.template-executive .r-entry-date {
+  font-size: 8.5pt;
+  color: #64748b;
+  font-weight: 600;
+}
+
+/* Print Specific Rules for High-Resolution PDF rendering */
+@media print {
+  body {
+    background: transparent !important;
+  }
+  .navbar, .builder-header, .editor-panel, .preview-controls, .mobile-view-tabs, .watermark-overlay {
+    display: none !important;
+  }
+  .preview-panel {
+    background: transparent !important;
+    padding: 0 !important;
+  }
+  .resume-paper {
+    box-shadow: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 100% !important;
+    page-break-after: avoid;
+    page-break-inside: avoid;
+  }
+}
+

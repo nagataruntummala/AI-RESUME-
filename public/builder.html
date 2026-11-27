@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Builder | Real-Time Editor & 5 Clean Templates</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/builder.css">
+  <link rel="stylesheet" href="css/templates.css">
+
+  <!-- html2pdf for High-Resolution ATS PDF Export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+  <!-- Top Builder Header -->
+  <header class="builder-header">
+    <div class="builder-header-left">
+      <a href="dashboard.html" class="back-btn" title="Back to Dashboard">
+        <img src="images/logo.png" alt="Resume Builder Logo" style="width: 28px; height: 28px; object-fit: contain;">
+        <span>Dashboard</span>
+      </a>
+      <input type="text" id="resumeTitleInput" class="resume-name-input" value="My ATS Resume" title="Click to rename resume">
+      <span id="saveStatusIndicator" class="save-indicator saved">✓ Saved</span>
+    </div>
+
+    <div class="builder-header-right">
+      <!-- 5 Templates Selector -->
+      <div class="template-picker-group">
+        <label for="templatePicker" class="template-picker-label">Template:</label>
+        <select id="templatePicker" class="template-select">
+          <option value="classic-ats">1. Classic ATS (Standard)</option>
+          <option value="modern-navy">2. Modern Navy (Crisp)</option>
+          <option value="compact-tech">3. Compact Tech (Skills First)</option>
+          <option value="two-column">4. Two-Column (Sidebar)</option>
+          <option value="executive">5. Executive (Corporate)</option>
+        </select>
+      </div>
+
+      <!-- Free Status Badge -->
+      <span id="previewBadge" class="badge badge-success">✓ 100% Free &amp; Clean</span>
+
+      <!-- Download Action Button -->
+      <button id="payDownloadBtn" class="btn btn-primary btn-sm">
+        📥 Download Clean PDF (Free)
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile View Toggle (Visible on phones & tablets) -->
+  <div class="mobile-view-tabs">
+    <button class="tab-btn active" id="tabEditForm">✏️ Edit Details</button>
+    <button class="tab-btn" id="tabLivePreview">👁️ Live Preview</button>
+  </div>
+
+  <!-- Main Split-Screen Workspace -->
+  <div class="builder-layout">
+
+    <!-- LEFT: Form Editor -->
+    <aside class="editor-panel">
+
+      <!-- 1. Personal Details -->
+      <div class="editor-section">
+        <div class="section-accordion-header">
+          <h3><span>👤</span> Personal Details</h3>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="section-accordion-body">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="fullName">Full Name <span class="req">*</span></label>
+              <input type="text" id="fullName" class="form-input" placeholder="e.g. Aarav Sharma">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="jobTitle">Target Job Role / Headline</label>
+              <input type="text" id="jobTitle" class="form-input" placeholder="e.g. Software Engineer Fresher">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address <span class="req">*</span></label>
+              <input type="email" id="email" class="form-input" placeholder="e.g. aarav.sharma@example.com">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number <span class="req">*</span></label>
+              <input type="text" id="phone" class="form-input" placeholder="e.g. +91 98765 43210">
+            </div>
+          </div>
+
+          <div class="form-group full-width">
+            <label class="form-label" for="location">City &amp; State / Country</label>
+            <input type="text" id="location" class="form-input" placeholder="e.g. Bengaluru, Karnataka, India">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="linkedin">LinkedIn Profile URL</label>
+              <input type="text" id="linkedin" class="form-input" placeholder="e.g. linkedin.com/in/aaravsharma">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="github">GitHub / Portfolio URL</label>
+              <input type="text" id="github" class="form-input" placeholder="e.g. github.com/aaravsharma">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Career Objective -->
+      <div class="editor-section">
+        <div class="section-accordion-header">
+          <h3><span>🎯</span> Career Objective / Summary</h3>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="section-accordion-body">
+          <div class="form-group full-width">
+            <label class="form-label" for="objective">Professional Summary / Placement Objective</label>
+            <textarea id="objective" class="form-textarea" rows="3" placeholder="A concise 2-3 line summary emphasizing your degree, core skills, and placement goals..."></textarea>
+            <span class="form-hint">Tip: ATS algorithms value keywords relevant to the job description you are targeting.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Education -->
+      <div class="editor-section">
+        <div class="section-accordion-header">
+          <h3><span>🎓</span> Education (College &amp; School)</h3>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="section-accordion-body">
+          <div id="educationList" class="dynamic-items-list">
+            <!-- Dynamic education cards injected here -->
+          </div>
+          <button type="button" class="btn-add-item" onclick="addEducation()">
+            + Add Education Degree
+          </button>
+        </div>
+      </div>
+
+      <!-- 4. Skills -->
+      <div class="editor-section">
+        <div class="section-accordion-header">
+          <h3><span>💡</span> Skills &amp; Competencies</h3>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="section-accordion-body">
+          <div class="form-group full-width">
+            <label class="form-label" for="technicalSkills">Technical Skills (Programming Languages, Databases, Frameworks)</label>
+            <input type="text" id="technicalSkills" class="form-input" placeholder="e.g. Java, Python, C++, React.js, Node.js, Express, SQL, MongoDB">
+            <span class="form-hint">Separate with commas</span>
+          </div>
+
+          <div class="form-group full-width">
+            <label class="form-label" for="toolsSkills">Tools &amp; Platforms (IDEs, Cloud, Version Control)</label>
+            <input type="text" id="toolsSkills" class="form-input" placeholder="e.g. Git, GitHub, VS Code, Postman, Linux, Docker, AWS Basics">
+          </div>
+
+          <div class="form-group full-width">
+            <label class="form-label" for="softSkills">Soft Skills / Core Strengths</label>
+            <input type="text" id="softSkills" class="form-input" placeholder="e.g. Problem Solving, Agile Collaboration, Fast Learner, Communication">
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Projects -->
+      <div class="editor-section">
+        <div class="section-accordion-header">
+          <h3><span>🚀</span> Academic &amp; Personal Projects</h3>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="section-accordion-body">
+          <div id="projectsList" class="dynamic-items-list">
+            <!-- Dynamic project items injected here -->
+          </div>
+          <button type="button" class="btn-add-item" onclick="addProject()">
+            + Add Another Project
+          </button>
+        </div>
+      </div>
+
+      <!-- 6. Internships / Experience -->
+      <div class="editor-section">
+        <div class="section-accordion-header">
+          <h3><span>💼</span> Internships &amp; Practical Training</h3>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="section-accordion-body">
+          <div id="internshipsList" class="dynamic-items-list">
+            <!-- Dynamic internships injected here -->
+          </div>
+          <button type="button" class="btn-add-item" onclick="addInternship()">
+            + Add Internship / Training
+          </button>
+        </div>
+      </div>
+
+      <!-- 7. Certifications -->
+      <div class="editor-section">
+        <div class="section-accordion-header">
+          <h3><span>📜</span> Certifications &amp; Courses</h3>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="section-accordion-body">
+          <div id="certificationsList" class="dynamic-items-list">
+            <!-- Dynamic certifications injected here -->
+          </div>
+          <button type="button" class="btn-add-item" onclick="addCertification()">
+            + Add Certification
+          </button>
+        </div>
+      </div>
+
+      <!-- 8. Achievements & Extracurriculars -->
+      <div class="editor-section">
+        <div class="section-accordion-header">
+          <h3><span>🏆</span> Achievements &amp; Extracurriculars</h3>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="section-accordion-body">
+          <div id="achievementsList" class="dynamic-items-list">
+            <!-- Dynamic achievements injected here -->
+          </div>
+          <button type="button" class="btn-add-item" onclick="addAchievement()">
+            + Add Achievement
+          </button>
+        </div>
+      </div>
+
+      <!-- 9. Languages -->
+      <div class="editor-section">
+        <div class="section-accordion-header">
+          <h3><span>🌐</span> Languages</h3>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="section-accordion-body">
+          <div id="languagesList" class="dynamic-items-list">
+            <!-- Dynamic languages injected here -->
+          </div>
+          <button type="button" class="btn-add-item" onclick="addLanguage()">
+            + Add Language
+          </button>
+        </div>
+      </div>
+
+    </aside>
+
+    <!-- RIGHT: Live Real-Time A4 Preview -->
+    <main class="preview-panel">
+      <div class="preview-controls">
+        <span class="preview-scale-info">📄 Standard A4 Preview (Auto-Scaled)</span>
+        <span style="font-size: 0.8rem; color: #e2e8f0;">Switches instantly without re-typing data</span>
+      </div>
+
+      <!-- The A4 Resume Document -->
+      <div class="resume-paper" id="resumePaperContainer">
+
+        <!-- Dynamic Template Content Container -->
+        <div id="resumePreviewContent">
+          <!-- Rendered in real-time by templates.js & builder.js -->
+        </div>
+
+      </div>
+    </main>
+
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/api.js"></script>
+  <script src="js/templates.js"></script>
+  <script src="js/pdf.js"></script>
+  <script src="js/builder.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Sign In | Resume Builder</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/auth.css">
+  <!-- Google Identity Services script -->
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <img src="images/logo.png" alt="Resume Builder Logo" class="brand-img">
+        Resume<span style="color: var(--navy-600);">Builder</span>
+      </a>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-light btn-sm">← Back to Home</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Auth Content -->
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <div class="auth-icon" style="background: transparent; border: none; box-shadow: none;">
+        <img src="images/logo.png" alt="Resume Builder" style="width: 64px; height: 64px; object-fit: contain;">
+      </div>
+      <h1 class="auth-title">Welcome Freshers</h1>
+      <p class="auth-desc">Sign in with your Google Account to manage and save your ATS resumes across placement drives.</p>
+
+      <!-- Google Sign-In Button Container -->
+      <div id="googleSignInBtn" class="google-btn-container">
+        <!-- Rendered dynamically via Google Identity Services in auth.js -->
+      </div>
+
+      <div class="auth-divider">or quick student sign in</div>
+
+      <!-- Quick Demo Sign-in Form -->
+      <form id="demoLoginForm" class="demo-login-form">
+        <div class="form-group">
+          <label class="form-label" for="demoName">Full Name</label>
+          <input type="text" id="demoName" class="form-input" placeholder="e.g. Aarav Sharma" value="Aarav Sharma" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="demoEmail">College / Personal Email</label>
+          <input type="email" id="demoEmail" class="form-input" placeholder="e.g. aarav.sharma@college.edu" value="aarav.sharma@college.edu" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem; width: 100%;">
+          Continue to Dashboard →
+        </button>
+      </form>
+
+      <p class="auth-note">
+        🔒 Fast Google Authentication. No passwords stored. Manual resume builder with zero marketing spam or courses.
+      </p>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

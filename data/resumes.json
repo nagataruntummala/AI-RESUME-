@@ -1,0 +1,355 @@
+{
+  "res_test_123": {
+    "id": "res_test_123",
+    "title": "Test SDE Resume",
+    "template": "classic-ats",
+    "personal": {
+      "fullName": "Aarav Sharma",
+      "email": "aarav@college.edu"
+    },
+    "userId": "demo_1794908600311",
+    "updatedAt": "2026-11-17T09:43:20.315Z",
+    "createdAt": "2026-11-17T09:43:20.315Z",
+    "isPaid": true,
+    "paidAt": "2026-11-17T09:43:20.333Z"
+  },
+  "res_1794908819499": {
+    "id": "res_1794908819499",
+    "title": "My ATS Resume",
+    "template": "classic-ats",
+    "isPaid": true,
+    "personal": {
+      "fullName": "Naga Tarun Tummala",
+      "jobTitle": "Software Engineering Fresher",
+      "email": "nagataruntummala@gmail.com",
+      "phone": "+91 98765 43210",
+      "location": "tenali,andhraprades,india",
+      "linkedin": "linkedin.com/in/nagataruntummala-dev",
+      "github": "github.com/nagataruntummala"
+    },
+    "objective": "Motivated Computer Science graduate with strong fundamentals in data structures, algorithms, and full-stack web development. Eager to contribute scalable problem-solving skills to a forward-thinking engineering team.",
+    "education": [
+      {
+        "school": "National Institute of Technology, Karnataka",
+        "degree": "B.Tech in Computer Science and Engineering",
+        "branch": "CSE",
+        "year": "2021 - 2025",
+        "score": "8.8 CGPA"
+      },
+      {
+        "school": "Delhi Public School, R.K. Puram",
+        "degree": "Class XII (CBSE - Science Stream)",
+        "branch": "PCM + CS",
+        "year": "2021",
+        "score": "94.6%"
+      }
+    ],
+    "skills": {
+      "technical": "JavaScript (ES6+), Python, C++, Java, React.js, Node.js, Express, HTML5, CSS3, SQL",
+      "tools": "Git, GitHub, VS Code, Postman, MongoDB, PostgreSQL, Linux, Docker Basics",
+      "soft": "Analytical Thinking, Agile Collaboration, Technical Writing, Fast Learner"
+    },
+    "projects": [
+      {
+        "title": "Smart Campus Placement Tracker",
+        "tech": "Node.js, Express, MongoDB, Vanilla JS",
+        "link": "github.com/aaravsharma/placement-tracker",
+        "bullets": "Designed and deployed a full-stack portal used by 300+ students to track company applications and interview rounds.\nImplemented JWT-based authentication and role-based access control for students and placement coordinators.\nOptimized MongoDB query performance with compound indexing, decreasing API response latency by 35%."
+      },
+      {
+        "title": "Algorithmic Stock Trend Visualizer",
+        "tech": "Python, Flask, Pandas, Chart.js",
+        "link": "github.com/aaravsharma/stock-visualizer",
+        "bullets": "Constructed an interactive financial metrics dashboard rendering 50-day and 200-day simple moving averages.\nFetched real-time financial market data via AlphaVantage REST APIs with client-side caching."
+      }
+    ],
+    "internships": [
+      {
+        "company": "TechSphere Solutions",
+        "role": "Full Stack Development Intern",
+        "duration": "May 2024 - Jul 2024",
+        "location": "Bengaluru (Hybrid)",
+        "bullets": "Developed 4 core RESTful API endpoints for customer onboarding, supporting 10,000+ daily requests.\nIdentified and fixed 12 high-priority UI and state-management bugs in the React client dashboard.\nParticipated in daily standups and sprint planning under Agile methodology."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Meta Front-End Developer Professional Certificate",
+        "issuer": "Coursera / Meta",
+        "year": "2024",
+        "url": "coursera.org/verify/meta-frontend"
+      },
+      {
+        "name": "AWS Certified Cloud Practitioner (Foundational)",
+        "issuer": "Amazon Web Services",
+        "year": "2023",
+        "url": "aws.amazon.com/verification"
+      }
+    ],
+    "achievements": [
+      {
+        "title": "Top 5 Finalist - HackKarnataka State Hackathon",
+        "year": "2024",
+        "description": "Competed against 120 teams to build an emergency relief SOS alert system in 36 hours."
+      },
+      {
+        "title": "Department Academic Excellence Award",
+        "year": "2023",
+        "description": "Awarded for securing top 3 ranking in the 3rd semester engineering batch."
+      }
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "Professional Working"
+      },
+      {
+        "language": "Hindi",
+        "proficiency": "Native"
+      }
+    ],
+    "paidAt": "2026-11-17T09:51:04.686Z",
+    "userId": "demo_1794908802785",
+    "updatedAt": "2026-11-17T09:51:04.689Z",
+    "createdAt": "2026-11-17T09:47:19.303Z"
+  },
+  "res_1794909332644": {
+    "id": "res_1794909332644",
+    "title": "My ATS Resume",
+    "template": "classic-ats",
+    "isPaid": true,
+    "personal": {
+      "fullName": "Sneha Reddy",
+      "jobTitle": "Software Engineering Fresher",
+      "email": "sneha.reddy@college.edu",
+      "phone": "+91 98765 43210",
+      "location": "Bengaluru, Karnataka",
+      "linkedin": "linkedin.com/in/aaravsharma-dev",
+      "github": "github.com/aaravsharma"
+    },
+    "objective": "Motivated Computer Science graduate with strong fundamentals in data structures, algorithms, and full-stack web development. Eager to contribute scalable problem-solving skills to a forward-thinking engineering team.",
+    "education": [
+      {
+        "school": "National Institute of Technology, Karnataka",
+        "degree": "B.Tech in Computer Science and Engineering",
+        "branch": "CSE",
+        "year": "2021 - 2025",
+        "score": "8.8 CGPA"
+      },
+      {
+        "school": "Delhi Public School, R.K. Puram",
+        "degree": "Class XII (CBSE - Science Stream)",
+        "branch": "PCM + CS",
+        "year": "2021",
+        "score": "94.6%"
+      }
+    ],
+    "skills": {
+      "technical": "JavaScript (ES6+), Python, C++, Java, React.js, Node.js, Express, HTML5, CSS3, SQL",
+      "tools": "Git, GitHub, VS Code, Postman, MongoDB, PostgreSQL, Linux, Docker Basics",
+      "soft": "Analytical Thinking, Agile Collaboration, Technical Writing, Fast Learner"
+    },
+    "projects": [
+      {
+        "title": "Smart Campus Placement Tracker",
+        "tech": "Node.js, Express, MongoDB, Vanilla JS",
+        "link": "github.com/aaravsharma/placement-tracker",
+        "bullets": "Designed and deployed a full-stack portal used by 300+ students to track company applications and interview rounds.\nImplemented JWT-based authentication and role-based access control for students and placement coordinators.\nOptimized MongoDB query performance with compound indexing, decreasing API response latency by 35%."
+      },
+      {
+        "title": "Algorithmic Stock Trend Visualizer",
+        "tech": "Python, Flask, Pandas, Chart.js",
+        "link": "github.com/aaravsharma/stock-visualizer",
+        "bullets": "Constructed an interactive financial metrics dashboard rendering 50-day and 200-day simple moving averages.\nFetched real-time financial market data via AlphaVantage REST APIs with client-side caching."
+      }
+    ],
+    "internships": [
+      {
+        "company": "TechSphere Solutions",
+        "role": "Full Stack Development Intern",
+        "duration": "May 2024 - Jul 2024",
+        "location": "Bengaluru (Hybrid)",
+        "bullets": "Developed 4 core RESTful API endpoints for customer onboarding, supporting 10,000+ daily requests.\nIdentified and fixed 12 high-priority UI and state-management bugs in the React client dashboard.\nParticipated in daily standups and sprint planning under Agile methodology."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Meta Front-End Developer Professional Certificate",
+        "issuer": "Coursera / Meta",
+        "year": "2024",
+        "url": "coursera.org/verify/meta-frontend"
+      },
+      {
+        "name": "AWS Certified Cloud Practitioner (Foundational)",
+        "issuer": "Amazon Web Services",
+        "year": "2023",
+        "url": "aws.amazon.com/verification"
+      }
+    ],
+    "achievements": [
+      {
+        "title": "Top 5 Finalist - HackKarnataka State Hackathon",
+        "year": "2024",
+        "description": "Competed against 120 teams to build an emergency relief SOS alert system in 36 hours."
+      },
+      {
+        "title": "Department Academic Excellence Award",
+        "year": "2023",
+        "description": "Awarded for securing top 3 ranking in the 3rd semester engineering batch."
+      }
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "Professional Working"
+      },
+      {
+        "language": "Hindi",
+        "proficiency": "Native"
+      }
+    ],
+    "paidAt": "2026-11-17T09:56:02.146Z",
+    "userId": "demo_1794909243610",
+    "updatedAt": "2026-11-17T09:56:02.151Z",
+    "createdAt": "2026-11-17T09:55:40.721Z"
+  },
+  "res_test_user_1794910956898": {
+    "id": "res_test_user_1794910956898",
+    "title": "Full Stack Engineer Resume",
+    "template": "modern-navy",
+    "personal": {
+      "fullName": "Aarav Sharma",
+      "email": "aarav.sharma@gmail.com"
+    },
+    "userId": "g_test_user_456",
+    "updatedAt": "2026-11-17T10:22:36.902Z",
+    "createdAt": "2026-11-17T10:22:36.902Z",
+    "isPaid": true,
+    "paidAt": "2026-11-17T10:22:36.919Z"
+  },
+  "res_1794910956908": {
+    "id": "res_1794910956908",
+    "title": "Full Stack Engineer Resume (Copy)",
+    "template": "modern-navy",
+    "personal": {
+      "fullName": "Aarav Sharma",
+      "email": "aarav.sharma@gmail.com"
+    },
+    "userId": "g_test_user_456",
+    "updatedAt": "2026-11-17T10:22:36.908Z",
+    "createdAt": "2026-11-17T10:22:36.908Z",
+    "isPaid": false
+  },
+  "res_1794913097531": {
+    "id": "res_1794913097531",
+    "title": "My ATS Resume",
+    "template": "classic-ats",
+    "isPaid": true,
+    "personal": {
+      "fullName": "Aarav Sharma",
+      "jobTitle": "Software Engineering Fresher",
+      "email": "aarav.sharma@gmail.com",
+      "phone": "+91 98765 43210",
+      "location": "Bengaluru, Karnataka",
+      "linkedin": "linkedin.com/in/aaravsharma-dev",
+      "github": "github.com/aaravsharma"
+    },
+    "objective": "Motivated Computer Science graduate with strong fundamentals in data structures, algorithms, and full-stack web development. Eager to contribute scalable problem-solving skills to a forward-thinking engineering team.",
+    "education": [
+      {
+        "school": "National Institute of Technology, Karnataka",
+        "degree": "B.Tech in Computer Science and Engineering",
+        "branch": "CSE",
+        "year": "2021 - 2025",
+        "score": "8.8 CGPA"
+      },
+      {
+        "school": "Delhi Public School, R.K. Puram",
+        "degree": "Class XII (CBSE - Science Stream)",
+        "branch": "PCM + CS",
+        "year": "2021",
+        "score": "94.6%"
+      }
+    ],
+    "skills": {
+      "technical": "JavaScript (ES6+), Python, C++, Java, React.js, Node.js, Express, HTML5, CSS3, SQL",
+      "tools": "Git, GitHub, VS Code, Postman, MongoDB, PostgreSQL, Linux, Docker Basics",
+      "soft": "Analytical Thinking, Agile Collaboration, Technical Writing, Fast Learner"
+    },
+    "projects": [
+      {
+        "title": "Smart Campus Placement Tracker",
+        "tech": "Node.js, Express, MongoDB, Vanilla JS",
+        "link": "github.com/aaravsharma/placement-tracker",
+        "bullets": "Designed and deployed a full-stack portal used by 300+ students to track company applications and interview rounds.\nImplemented JWT-based authentication and role-based access control for students and placement coordinators.\nOptimized MongoDB query performance with compound indexing, decreasing API response latency by 35%."
+      },
+      {
+        "title": "Algorithmic Stock Trend Visualizer",
+        "tech": "Python, Flask, Pandas, Chart.js",
+        "link": "github.com/aaravsharma/stock-visualizer",
+        "bullets": "Constructed an interactive financial metrics dashboard rendering 50-day and 200-day simple moving averages.\nFetched real-time financial market data via AlphaVantage REST APIs with client-side caching."
+      }
+    ],
+    "internships": [
+      {
+        "company": "TechSphere Solutions",
+        "role": "Full Stack Development Intern",
+        "duration": "May 2024 - Jul 2024",
+        "location": "Bengaluru (Hybrid)",
+        "bullets": "Developed 4 core RESTful API endpoints for customer onboarding, supporting 10,000+ daily requests.\nIdentified and fixed 12 high-priority UI and state-management bugs in the React client dashboard.\nParticipated in daily standups and sprint planning under Agile methodology."
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Meta Front-End Developer Professional Certificate",
+        "issuer": "Coursera / Meta",
+        "year": "2024",
+        "url": "coursera.org/verify/meta-frontend"
+      },
+      {
+        "name": "AWS Certified Cloud Practitioner (Foundational)",
+        "issuer": "Amazon Web Services",
+        "year": "2023",
+        "url": "aws.amazon.com/verification"
+      }
+    ],
+    "achievements": [
+      {
+        "title": "Top 5 Finalist - HackKarnataka State Hackathon",
+        "year": "2024",
+        "description": "Competed against 120 teams to build an emergency relief SOS alert system in 36 hours."
+      },
+      {
+        "title": "Department Academic Excellence Award",
+        "year": "2023",
+        "description": "Awarded for securing top 3 ranking in the 3rd semester engineering batch."
+      }
+    ],
+    "languages": [
+      {
+        "language": "English",
+        "proficiency": "Professional Working"
+      },
+      {
+        "language": "Hindi",
+        "proficiency": "Native"
+      }
+    ],
+    "paidAt": "2026-11-17T10:59:42.467Z",
+    "userId": "g_YWFyYXYuc2hhcm1h",
+    "updatedAt": "2026-11-17T10:59:42.471Z",
+    "createdAt": "2026-11-17T10:59:42.471Z"
+  },
+  "res_free_test": {
+    "id": "res_free_test",
+    "title": "Free Placement Resume",
+    "template": "classic-ats",
+    "personal": {
+      "fullName": "Aarav Sharma"
+    },
+    "userId": "usr_test_free",
+    "isPaid": true,
+    "updatedAt": "2026-11-27T16:37:44.122Z",
+    "createdAt": "2026-11-27T16:37:44.122Z"
+  }
+}
